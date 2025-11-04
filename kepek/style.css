@@ -47,8 +47,8 @@ body{
 .negyedik_kepestarolo{
     display: grid;
      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 20px;
-  justify-items: center;
+    gap: 20px;
+    justify-items: center;
 }
 .haromkep{
     margin: 10px;
@@ -56,25 +56,25 @@ body{
     margin-top: 0px;
     margin-bottom: 0px;
     background-color: rgb(133, 235, 235);
+    outline: 5px solid black;
 }
 .haromkep2{
     margin: 10px;
     margin-top: 0px;
     margin-bottom: 0px;
     background-color: rgb(133, 235, 235);
+    outline: 5px solid black;
 }
 .haromkep3{
     margin-right: 0px;
     margin-bottom: 0px;
     background-color: rgb(133, 235, 235);
+    outline: 5px solid black;
 
 }
 h2{
     text-align: center;
     background-color: rgb(35, 71, 92);
-}
-.kepek{
-    
 }
 p{
     margin: 10px;
